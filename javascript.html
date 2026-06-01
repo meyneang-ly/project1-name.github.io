@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click me</title>
+</head>
+<body>
+
+    <!-- <hr />
+    <p id="message">Hello</p> -->
+
+    <!-- <!-- <button type="button" onClick="changetext()">
+        Click me to change text
+    </button>
+
+    <h1>My first Javascritp</h1>
+    <button type="button" onClick="alert('h1')">Click me</button>
+
+
+    <script>
+        function changetext() {
+            document.getElementById('message').innerHTML = "New text"
+        }
+    </script> -->
+
+
+
+    <button type="button" onclick="on()">Turn on the light</button>
+    <img id="myImage" src="images/lightoff.png" alt="light off image" width="100px">
+    <button type="button" onclick="off()">Turn off the light</button>
+     
+    <script>
+        function on(){
+            document.getElementById('myImage').src='images/lighton.png';
+        }
+        
+        function off(){
+            document.getElementById('myImage'). src='images/lightoff.png';
+        }
+    </script>
+    
+</body>
+</html>
